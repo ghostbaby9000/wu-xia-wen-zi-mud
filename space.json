@@ -1,0 +1,8 @@
+{
+  "description": "A single-player wuxia text MUD game inspired by classic zMUD play, with classic sects and preset real-time automatic combat moves.",
+  "entry": "client/dist/index.html",
+  "name": "武俠文字 MUD",
+  "platformVersion": 33,
+  "runtime": "typescript",
+  "slug": "wu-xia-wen-zi-mud"
+}

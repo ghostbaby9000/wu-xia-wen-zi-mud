@@ -1,0 +1,29 @@
+# 套件與建置產物
+node_modules/
+dist/
+dist-cvm/
+.bun-cache/
+*.tsbuildinfo
+
+# Muse 平台本機狀態
+.space-build/
+.space-build-cvm/
+.harness/
+audits/
+.xmds-icon
+
+# 遊戲存檔（角色進度不進版控）
+app.db
+app.db-shm
+app.db-wal
+blobs/
+
+# 原始碼下載包（scripts/package-source.py 產生）
+client/src/assets/wu-xia-wen-zi-mud-source.zip
+
+# 二進位圖示素材（上傳管道僅支援 UTF-8，見 README）
+icon.webp
+
+# 同步紀錄
+*.muse-github-snapshot-sync.json
+*.muse-github-snapshot-sync.json.tmp-*
